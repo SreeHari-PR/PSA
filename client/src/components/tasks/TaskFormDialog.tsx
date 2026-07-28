@@ -138,7 +138,7 @@ export function TaskFormDialog({ open, onOpenChange, task }: TaskFormDialogProps
           {projects.length > 0 && (
             <div>
               <Label className="text-slate-300 text-sm">Project</Label>
-              <Select value={watch('projectId') || ''} onValueChange={(v) => setValue('projectId', v)}>
+              <Select value={watch('projectId') || ''} onValueChange={(v) => setValue('projectId', v || undefined)}>
                 <SelectTrigger className="mt-1 bg-white/5 border-white/10 text-slate-200">
                   <SelectValue placeholder="No project" />
                 </SelectTrigger>

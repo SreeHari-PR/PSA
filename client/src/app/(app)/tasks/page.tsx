@@ -143,7 +143,7 @@ export default function TasksPage() {
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" />
           <Input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Search tasks..." className="pl-9 bg-white/5 border-white/10 text-white placeholder:text-slate-500" />
         </div>
-        <Select value={filterStatus} onValueChange={setFilterStatus}>
+        <Select value={filterStatus} onValueChange={(v) => v && setFilterStatus(v)}>
           <SelectTrigger className="w-36 bg-white/5 border-white/10 text-slate-300">
             <SelectValue />
           </SelectTrigger>
@@ -154,7 +154,7 @@ export default function TasksPage() {
             <SelectItem value="done">Done</SelectItem>
           </SelectContent>
         </Select>
-        <Select value={filterPriority} onValueChange={setFilterPriority}>
+        <Select value={filterPriority} onValueChange={(v) => v && setFilterPriority(v)}>
           <SelectTrigger className="w-36 bg-white/5 border-white/10 text-slate-300">
             <SelectValue />
           </SelectTrigger>
